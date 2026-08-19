@@ -4,9 +4,9 @@ import './Experience.css';
 const experiences = [
   {
     date: 'June 2026',
-    title: 'Software Developer Intern',
+    title: 'Data Automation and Reporting Intern',
     org: 'New York City Law Department',
-    desc: `Designing a React frontend with an animated D3.js org-chart visualization, supporting zoom/pan navigation and live search-to-node highlighting for fast employee lookup across the department's 1,500+ employees. Architecting a PostgreSQL schema with a self-referencing supervisor relationship to model the department's reporting hierarchy, and building a Node.js, GraphQL API (Apollo Server) to support nested queries and filtering by team, supervisor, and seat location.`,
+    desc: `Built automated data-validation and correction workflows in Power Automate and SharePoint for a citywide claims-reporting pipeline processing 3,800+ claims across 25+ City agencies, with a scheduled SQL Server import and Power BI reporting layer, plus a Power Apps frontend for agency submissions. Designed a React frontend with an animated D3.js org-chart visualization and a Node.js/Apollo Server GraphQL backend backed by PostgreSQL to model and query the department’s reporting hierarchy across 1,500+ employees. Automated removal of legacy Windows.old installation files using PowerShell scripts deployed through PDQ Deploy across 200+ department devices, reducing manual IT cleanup work.`,
     current: true,
     logo: 'https://media.licdn.com/dms/image/v2/C560BAQFjWwnIAJmilg/company-logo_200_200/company-logo_200_200/0/1631310494335?e=1779321600&v=beta&t=_PL6TZa-4QrsWoc0wfxoMdSQvK7eE779FLkGIZoOYUI',
   },
