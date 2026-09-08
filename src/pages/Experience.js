@@ -4,7 +4,7 @@ import './Experience.css';
 const experiences = [
   {
     date: 'June 2026',
-    title: 'Data Automation and Reporting Intern',
+    title: 'Software Developer Intern',
     org: 'New York City Law Department',
     desc: `Built automated data-validation and correction workflows in Power Automate and SharePoint for a citywide claims-reporting pipeline processing 3,800+ claims across 25+ City agencies, with a scheduled SQL Server import and Power BI reporting layer, plus a Power Apps frontend for agency submissions. Designed a React frontend with an animated D3.js org-chart visualization and a Node.js/Apollo Server GraphQL backend backed by PostgreSQL to model and query the department’s reporting hierarchy across 1,500+ employees. Automated removal of legacy Windows.old installation files using PowerShell scripts deployed through PDQ Deploy across 200+ department devices, reducing manual IT cleanup work.`,
     current: true,
@@ -31,7 +31,7 @@ const experiences = [
     title: 'Software Developer & Project Lead',
     org: 'Hunter College · New York City, NY',
     desc: `Leading the Project Development Program, managing a team of developers using Agile methodologies, conducting regular code reviews, and tracking tasks. Currently building an AI knowledge management agent using Python, LangChain, OpenAI GPT, and NLP. Developing the system with FastAPI, ChromaDB, and Docker, applying DevOps practices.`,
-    current: false,
+    current: true,
     logo: 'https://media.licdn.com/dms/image/v2/D4E0BAQFCVywN3AN0XQ/company-logo_100_100/company-logo_100_100/0/1722866745747/huntercsclub_logo?e=1779321600&v=beta&t=aB4n-ihQ37j3Q3oKVPFoOlC7L7rwQ8KL_O5oOk0iwRA',
   },
   {
